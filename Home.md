@@ -24,11 +24,11 @@ En go to this user
 
 `su amigo`
 
-Update your repositories and install two utilities:
+Update your repositories and install some utilities:
 
 `sudo apt-get update`
 
-`sudo apt-get install wget software-properties-common`
+`sudo apt-get install wget software-properties-common bash-completion`
 
 Then follow the readme of this package:
 
