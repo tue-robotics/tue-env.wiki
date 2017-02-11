@@ -1,5 +1,8 @@
-Welcome to the tue-env wiki!
+#Welcome to the tue-env wiki!#
 
+11feb2017 - HvR - The information below is no longer applicable. The switch to Ubuntu 16.04 and Ros Kinetic is completed. You are advised to do the same.
+
+---
 To install ros-indigo under ubuntu 16:04 follow these steps:
 
 Follow this page: https://docs.docker.com/engine/installation/linux/ubuntulinux/
